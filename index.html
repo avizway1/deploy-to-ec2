@@ -1,1 +1,229 @@
-<h1> THis webpage is deploying from CICD pipeline from GIT </h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CI/CD Pipelines in 2026</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0d1117;
+      color: #c9d1d9;
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, #161b22, #21262d);
+      border-bottom: 1px solid #30363d;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.4rem;
+      color: #58a6ff;
+      margin-bottom: 8px;
+    }
+    header p {
+      color: #8b949e;
+      font-size: 1rem;
+    }
+    .badge {
+      display: inline-block;
+      background: #238636;
+      color: #fff;
+      font-size: 0.75rem;
+      padding: 3px 10px;
+      border-radius: 12px;
+      margin-top: 10px;
+    }
+    main {
+      max-width: 960px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    section {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      padding: 30px;
+      margin-bottom: 28px;
+    }
+    section h2 {
+      color: #58a6ff;
+      font-size: 1.35rem;
+      margin-bottom: 14px;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 8px;
+    }
+    section p { margin-bottom: 12px; color: #c9d1d9; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    ul li { margin-bottom: 8px; color: #c9d1d9; }
+    ul li strong { color: #79c0ff; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .card {
+      background: #0d1117;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      padding: 18px;
+      text-align: center;
+    }
+    .card .icon { font-size: 2rem; margin-bottom: 8px; }
+    .card h3 { color: #e6edf3; font-size: 0.95rem; margin-bottom: 6px; }
+    .card p { font-size: 0.82rem; color: #8b949e; }
+    .pipeline {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .stage {
+      background: #21262d;
+      border: 1px solid #388bfd55;
+      border-radius: 6px;
+      padding: 10px 18px;
+      font-size: 0.88rem;
+      color: #79c0ff;
+      font-weight: 600;
+    }
+    .arrow { color: #388bfd; font-size: 1.2rem; }
+    .highlight {
+      background: #0d419d22;
+      border-left: 3px solid #58a6ff;
+      padding: 12px 16px;
+      border-radius: 0 6px 6px 0;
+      margin-top: 14px;
+      font-size: 0.92rem;
+      color: #a5d6ff;
+    }
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      color: #6e7681;
+      font-size: 0.82rem;
+      border-top: 1px solid #21262d;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>CI/CD Pipelines in 2026</h1>
+  <p>Deployed via automated pipeline from GitHub &rarr; EC2</p>
+  <span class="badge">Live Deployment</span>
+</header>
+
+<main>
+
+  <section>
+    <h2>What is a CI/CD Pipeline?</h2>
+    <p>A <strong>CI/CD pipeline</strong> (Continuous Integration / Continuous Delivery) is an automated workflow that takes code from a developer's commit all the way through testing, security scanning, and deployment — without manual intervention.</p>
+    <p>In 2026, CI/CD is no longer optional. It is the baseline expectation for any engineering team shipping software at scale, whether to cloud VMs, containers, serverless functions, or edge nodes.</p>
+  </section>
+
+  <section>
+    <h2>Typical Modern Pipeline Stages</h2>
+    <div class="pipeline">
+      <div class="stage">Code Commit</div>
+      <div class="arrow">&#8594;</div>
+      <div class="stage">Build</div>
+      <div class="arrow">&#8594;</div>
+      <div class="stage">Unit Tests</div>
+      <div class="arrow">&#8594;</div>
+      <div class="stage">SAST / Scan</div>
+      <div class="arrow">&#8594;</div>
+      <div class="stage">Staging Deploy</div>
+      <div class="arrow">&#8594;</div>
+      <div class="stage">Integration Tests</div>
+      <div class="arrow">&#8594;</div>
+      <div class="stage">Production Deploy</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Key Trends in 2026</h2>
+    <ul>
+      <li><strong>AI-Assisted Pipelines:</strong> LLM-powered tools auto-generate test cases, detect flaky tests, and suggest pipeline optimizations based on historical run data.</li>
+      <li><strong>Supply Chain Security (SLSA Level 3+):</strong> Signed commits, provenance attestations, and SBOM generation are now standard in regulated industries.</li>
+      <li><strong>GitOps at Scale:</strong> ArgoCD, Flux, and custom GitOps operators manage thousands of microservice deployments from a single Git state.</li>
+      <li><strong>Platform Engineering:</strong> Internal Developer Platforms (IDPs) expose self-service pipelines so teams deploy without touching infrastructure YAML.</li>
+      <li><strong>Ephemeral Environments:</strong> Every pull request spins up a complete preview environment, tested and torn down automatically.</li>
+      <li><strong>eBPF-Based Observability:</strong> Runtime security and performance tracing baked directly into pipeline-deployed workloads.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Popular CI/CD Tools in 2026</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">&#9889;</div>
+        <h3>GitHub Actions</h3>
+        <p>Tightly integrated with repos; massive marketplace of reusable workflows.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#128736;</div>
+        <h3>Jenkins (Cloud-Native)</h3>
+        <p>Still widely used, now running as Kubernetes-native controller with JCasC.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#128640;</div>
+        <h3>AWS CodePipeline</h3>
+        <p>Fully managed; deep integration with EC2, ECS, Lambda, and CodeDeploy.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#128190;</div>
+        <h3>ArgoCD / Flux</h3>
+        <p>GitOps-native delivery — cluster state is always reconciled to Git truth.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#128295;</div>
+        <h3>Tekton</h3>
+        <p>Kubernetes-native pipelines; building block for enterprise platform teams.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#127760;</div>
+        <h3>Dagger</h3>
+        <p>Portable pipelines as code — run the same pipeline locally or in any CI.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>This Deployment Pipeline</h2>
+    <p>This page was deployed using the following automated workflow:</p>
+    <ul>
+      <li>Developer pushes code to the <strong>main</strong> branch on GitHub.</li>
+      <li>A webhook triggers the CI/CD pipeline automatically.</li>
+      <li>The pipeline SSHs into the <strong>AWS EC2</strong> instance.</li>
+      <li>It pulls the latest code, restarts the web server, and serves the updated page.</li>
+    </ul>
+    <div class="highlight">
+      Zero manual steps. Zero downtime. Every push is live within seconds.
+    </div>
+  </section>
+
+  <section>
+    <h2>CI/CD Best Practices for 2026</h2>
+    <ul>
+      <li><strong>Shift-Left Testing:</strong> Run fast unit and lint checks in under 2 minutes so developers get instant feedback.</li>
+      <li><strong>Immutable Artifacts:</strong> Build once, promote the same artifact through staging and production — never rebuild.</li>
+      <li><strong>Secrets Management:</strong> Use Vault, AWS Secrets Manager, or GitHub OIDC — never store secrets in pipeline YAML.</li>
+      <li><strong>Pipeline as Code:</strong> Version your pipeline definition in the same repo as your application code.</li>
+      <li><strong>Observability:</strong> Every deployment emits structured logs, metrics, and traces — correlated with the commit SHA that triggered it.</li>
+      <li><strong>Canary &amp; Blue-Green Deploys:</strong> Gradually roll out changes to reduce blast radius of bad releases.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <p>Deployed automatically via CI/CD &mdash; GitHub &rarr; AWS EC2 &mdash; 2026</p>
+</footer>
+
+</body>
+</html>
